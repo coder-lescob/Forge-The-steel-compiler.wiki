@@ -2,7 +2,7 @@
 
 ## intro
 
-Hello, this is the wiki of *Forge - The steel compiler* a language that I created in 2025. It explains how to use *Forge - The steel compiler*, [how it works](https://github.com/coder-lescob/Forge-The-steel-compiler/wiki/The-functioning-of-Forge-%E2%80%90-The-steel-compiler) and [how programed it did it](https://github.com/coder-lescob/Forge-The-steel-compiler/wiki/The-history-of-Forge-%E2%80%90-The-steel-compiler).
+Hello, this is the wiki of *Forge - The steel compiler* the compiler of *Steel* a language that I created in 2025. It explains how to use *Forge - The steel compiler*, [how it works](https://github.com/coder-lescob/Forge-The-steel-compiler/wiki/The-functioning-of-Forge-%E2%80%90-The-steel-compiler) and [how I programed it](https://github.com/coder-lescob/Forge-The-steel-compiler/wiki/The-history-of-Forge-%E2%80%90-The-steel-compiler).
 
 ## why ?
 
