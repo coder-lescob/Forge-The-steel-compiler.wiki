@@ -1,5 +1,3 @@
-# The history of *Forge - The steel compiler*
-
 ## Assembly
 
 In 2025, I started to wonder how programing languages works. So I met with **assembly** (for linux because it is easier). I already knew *C* and *C++* at the time but not as deep as now. I quickly learned a few things about assembly like syscalls for linux and that the instructions are all really simple (and it makes sens how could a computer execute my entire compiler in one step ?). I also leared that if I don't comment every register usage or instruction I find myself lost.
