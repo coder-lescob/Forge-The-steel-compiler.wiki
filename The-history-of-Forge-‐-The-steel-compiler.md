@@ -20,4 +20,4 @@ Then at Chrismast I had a book called ***The C programming language***, this boo
 
 ## The current *C* version
 
-So I created a version in pure *C*, with a little *python* to help generate syntaxes faster and better. See the page: (functioning of Forge)[https://github.com/coder-lescob/Forge-The-steel-compiler/wiki/The-functioning-of-Forge-%E2%80%90-The-steel-compiler]
+So I created a version in pure *C*, with a little *python* to help generate syntaxes faster and better. See the page: [functioning of Forge](https://github.com/coder-lescob/Forge-The-steel-compiler/wiki/The-functioning-of-Forge-%E2%80%90-The-steel-compiler) for more details on the current version of the compiler.
